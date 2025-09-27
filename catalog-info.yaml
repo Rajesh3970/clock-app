@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: clock-app
+  description: Simple clock service returning current time
+  tags:
+    - python
+    - flask
+spec:
+  type: service
+  owner: team-dev
+  lifecycle: experimental
+  system: sample-apps
